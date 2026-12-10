@@ -33,3 +33,11 @@ portions.
 
 If a file here is attributed incorrectly, open an issue and it will be
 corrected or removed.
+
+## Claude Pack (`claude/`)
+
+The 31 skills in `claude/skills/` were written for this collection (MIT).
+`claude/CLAUDE.md` adapts rules from
+[drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) (MIT).
+The `ccusage` skill documents the [ccusage](https://github.com/ccusage/ccusage) CLI (MIT)
+and includes no code from it.

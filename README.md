@@ -1,6 +1,6 @@
 # Open Source Skills for Agents
 
-**94 agent skills in the portable `SKILL.md` format, plus a seven-role build-and-ship team, agent definitions for OpenCode and Claude Code, and the notes, reports, and research behind them — in one repository.**
+**125 agent skills in the portable `SKILL.md` format (94 in `skills/` plus the 31-skill [Claude Pack](claude/README.md)), plus a seven-role build-and-ship team, agent definitions for OpenCode and Claude Code, and the notes, reports, and research behind them — in one repository.**
 
 Agent skills are instruction packs that teach a coding agent how to do a specific kind of work well. This collection covers the whole lifecycle of software work: deciding what to build, planning it, implementing and verifying it, designing the interface, shipping it, researching problems, contributing to open source, and running client work.
 
@@ -53,7 +53,8 @@ Skills are not separate programs. They guide the agent's normal tools: reading f
 | Freelancing and client work | 5 | Lead generation, proposals and pricing, product leadership, delivery, operations |
 | Goals, advice, and orchestration | 3 | Goal definition, expert advice, subagent orchestration |
 | Build and ship | 1 | `build-ship-team`: seven named agents, six gates, evidence-based release |
-| **Total** | **94** | Plus 7 OpenCode agents, 7 Claude Code agents, 14 commands, and 8 reference notes, 2 reports, and 9 research notes in `docs/` |
+| Claude Pack (`claude/`) | 31 | AI/ML, proactive testing and system design, senior-dev specialties, design, content, and role skills. See [claude/README.md](claude/README.md) |
+| **Total** | **125** | Plus 7 OpenCode agents, 7 Claude Code agents, 14 commands, and 8 reference notes, 2 reports, and 9 research notes in `docs/` |
 
 ## How skills load
 
@@ -279,6 +280,7 @@ agents/                 7 OpenCode agents, 7 Claude Code agents
   opencode/
   claude/
 commands/               14 slash commands for OpenCode
+claude/                 Claude Pack: 31 skills, token-lean CLAUDE.md, README
 licenses/               third-party license texts
 docs/                   reference notes, reports, and research
   reports/

@@ -53,6 +53,8 @@ Map the request to the smallest set of skills that improves the result, load the
 | Plan, timeline, status report | project-manager | |
 | Token cost, usage, limits | ccusage | token-efficiency |
 
+`systematic-debugging` and `frontend-design` come from the repository's main `skills/` folder. If they are not installed, fall back to `test-suggester` or `accessibility-audit`.
+
 ## Rules
 
 - Prefer one well-applied skill over three skimmed ones.

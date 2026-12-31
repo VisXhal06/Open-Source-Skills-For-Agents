@@ -1,6 +1,6 @@
 # Open Source Skills for Agents
 
-**125 agent skills in the portable `SKILL.md` format (94 in `skills/` plus the 31-skill [Claude Pack](claude/README.md)), plus a seven-role build-and-ship team, agent definitions for OpenCode and Claude Code, and the notes, reports, and research behind them — in one repository.**
+**130 agent skills in the portable `SKILL.md` format (99 in `skills/` plus the 31-skill [Claude Pack](claude/README.md)), plus a seven-role build-and-ship team, agent definitions for OpenCode and Claude Code, and the notes, reports, and research behind them — in one repository.**
 
 Agent skills are instruction packs that teach a coding agent how to do a specific kind of work well. This collection covers the whole lifecycle of software work: deciding what to build, planning it, implementing and verifying it, designing the interface, shipping it, researching problems, contributing to open source, and running client work.
 
@@ -51,6 +51,7 @@ Skills are not separate programs. They guide the agent's normal tools: reading f
 | Integrations | 5 | Composio, InsForge app work, CLI, debugging, integrations |
 | Engineering leadership | 7 | Senior-dev operating system, project kickoff, codebase playbooks, testing, delegation, docs, launch readiness |
 | Freelancing and client work | 5 | Lead generation, proposals and pricing, product leadership, delivery, operations |
+| Legal pages and compliance | 5 | Privacy policies, terms, compliance checks, legal risk scoring, and `legal-pages` for writing and reviewing pages from what the product really does |
 | Goals, advice, and orchestration | 3 | Goal definition, expert advice, subagent orchestration |
 | Build and ship | 1 | `build-ship-team`: seven named agents, six gates, evidence-based release |
 | Claude Pack (`claude/`) | 31 | AI/ML, proactive testing and system design, senior-dev specialties, design, content, and role skills. See [claude/README.md](claude/README.md) |
@@ -162,7 +163,7 @@ find ~/.agents/skills -mindepth 1 -maxdepth 1 -type d | wc -l
 for d in ~/.agents/skills/*/; do [ -f "$d/SKILL.md" ] || echo "missing: $d"; done
 ```
 
-Expect **94** skill folders (or more if you already had skills), and no output from the second command. Then restart the agent session so it re-indexes the skills.
+Expect **99** skill folders (or more if you already had skills), and no output from the second command. Then restart the agent session so it re-indexes the skills.
 
 ### 5. Optional: install the agents and commands
 
@@ -203,13 +204,13 @@ Windows (PowerShell) only:
 
 ## Let your agent install everything itself
 
-Paste this prompt into a fresh agent session. The agent will detect its own skills directory, clone the repo, install all 94 skills, verify them, optionally install the agents and commands, clean up, and report back.
+Paste this prompt into a fresh agent session. The agent will detect its own skills directory, clone the repo, install all 99 skills, verify them, optionally install the agents and commands, clean up, and report back.
 
 ```text
 Install the Open-Source-Skills-For-Agents collection on this machine.
 
 Repository: https://github.com/VisXhal06/Open-Source-Skills-For-Agents
-Goal: make all 94 skills available to you in future sessions.
+Goal: make all 99 skills available to you in future sessions.
 
 Rules:
 1. Detect the global skills directory your harness loads:
@@ -220,7 +221,7 @@ Rules:
 2. Clone the repository into a temporary directory.
 3. Copy every folder inside skills/ into the global skills directory. Do not copy docs/ or README.md.
 4. Never delete unrelated skills. If a skill name already exists, compare both versions, keep the newer content, and report the conflict.
-5. Verify that each of the 94 copied folders contains a SKILL.md with name and description frontmatter.
+5. Verify that each of the 99 copied folders contains a SKILL.md with name and description frontmatter.
 6. If my harness is OpenCode or Claude Code, also install the agents and commands:
    - OpenCode: agents/opencode/*.md -> ~/.config/opencode/agents/, commands/*.md -> ~/.config/opencode/commands/
    - Claude Code: agents/claude/*.md -> ~/.claude/agents/
@@ -229,7 +230,7 @@ Rules:
 8. Report the destination path, how many skills were installed, which agents and commands were installed, any conflicts, and remind me to restart the session so you re-index the skills.
 ```
 
-The agent should finish with a report like: destination path, 94 installed, agents and commands listed, 0 conflicts, and a reminder to restart. If it cannot find its skills directory, it should ask rather than install somewhere arbitrary.
+The agent should finish with a report like: destination path, 99 installed, agents and commands listed, 0 conflicts, and a reminder to restart. If it cannot find its skills directory, it should ask rather than install somewhere arbitrary.
 
 For a project-local install, change rule 1 to the project path (`.agents/skills` for OpenCode, `.claude/skills` for Claude Code) and install there instead.
 
@@ -272,7 +273,7 @@ Re-copying overwrites skills with the same name. Back up any local edits first. 
 ## Repository layout
 
 ```text
-skills/                 94 skill packages, one folder per skill
+skills/                 99 skill packages, one folder per skill
   <skill-name>/
     SKILL.md            name, description, and instructions
     ...                 optional scripts, references, templates, assets
@@ -292,7 +293,7 @@ ATTRIBUTION.md          third-party skills and their licenses
 ## Skill index
 
 <details>
-<summary>All 94 skills (alphabetical)</summary>
+<summary>All 99 skills (alphabetical)</summary>
 
 - [advisor](skills/advisor/SKILL.md)
 - [agent-delegation](skills/agent-delegation/SKILL.md)
@@ -303,8 +304,9 @@ ATTRIBUTION.md          third-party skills and their licenses
 - [build-ship-team](skills/build-ship-team/SKILL.md)
 - [caveman](skills/caveman/SKILL.md)
 - [cloudflare](skills/cloudflare/SKILL.md)
-- [codebase-playbook](skills/codebase-playbook/SKILL.md)
 - [code-change-verification](skills/code-change-verification/SKILL.md)
+- [codebase-playbook](skills/codebase-playbook/SKILL.md)
+- [compliance-check](skills/compliance-check/SKILL.md)
 - [composio](skills/composio/SKILL.md)
 - [design-critique](skills/design-critique/SKILL.md)
 - [design-engineering](skills/design-engineering/SKILL.md)
@@ -343,6 +345,8 @@ ATTRIBUTION.md          third-party skills and their licenses
 - [interaction-motion](skills/interaction-motion/SKILL.md)
 - [large-codebase-navigator](skills/large-codebase-navigator/SKILL.md)
 - [launch-readiness](skills/launch-readiness/SKILL.md)
+- [legal-pages](skills/legal-pages/SKILL.md)
+- [legal-risk-assessment](skills/legal-risk-assessment/SKILL.md)
 - [llm-release-gate](skills/llm-release-gate/SKILL.md)
 - [mcp-builder](skills/mcp-builder/SKILL.md)
 - [nextjs-on-cloudflare](skills/nextjs-on-cloudflare/SKILL.md)
@@ -355,6 +359,7 @@ ATTRIBUTION.md          third-party skills and their licenses
 - [oss-senior-engineer](skills/oss-senior-engineer/SKILL.md)
 - [oss-system-designer](skills/oss-system-designer/SKILL.md)
 - [oss-uiux-frontend](skills/oss-uiux-frontend/SKILL.md)
+- [privacy-policy](skills/privacy-policy/SKILL.md)
 - [project-kickoff](skills/project-kickoff/SKILL.md)
 - [rea](skills/rea/SKILL.md)
 - [receiving-code-review](skills/receiving-code-review/SKILL.md)
@@ -367,6 +372,7 @@ ATTRIBUTION.md          third-party skills and their licenses
 - [subagent-driven-development](skills/subagent-driven-development/SKILL.md)
 - [subagents](skills/subagents/SKILL.md)
 - [systematic-debugging](skills/systematic-debugging/SKILL.md)
+- [terms-of-service](skills/terms-of-service/SKILL.md)
 - [test-driven-development](skills/test-driven-development/SKILL.md)
 - [testing-strategy](skills/testing-strategy/SKILL.md)
 - [understand](skills/understand/SKILL.md)
@@ -381,9 +387,9 @@ ATTRIBUTION.md          third-party skills and their licenses
 - [vercel-react-best-practices](skills/vercel-react-best-practices/SKILL.md)
 - [verification-before-completion](skills/verification-before-completion/SKILL.md)
 - [visual-ui-design](skills/visual-ui-design/SKILL.md)
-- [webapp-testing](skills/webapp-testing/SKILL.md)
 - [web-design-guidelines](skills/web-design-guidelines/SKILL.md)
 - [web-perf](skills/web-perf/SKILL.md)
+- [webapp-testing](skills/webapp-testing/SKILL.md)
 - [workers-best-practices](skills/workers-best-practices/SKILL.md)
 - [wrangler](skills/wrangler/SKILL.md)
 - [writing-plans](skills/writing-plans/SKILL.md)
@@ -393,7 +399,7 @@ ATTRIBUTION.md          third-party skills and their licenses
 
 ## Documentation
 
-- [OpenCode Skills](docs/OpenCode%20Skills.md) — complete reference for all 94 skills, including invocation examples and workflow recipes
+- [OpenCode Skills](docs/OpenCode%20Skills.md) — reference for 94 of the skills, including invocation examples and workflow recipes
 - [Build Ship Team](docs/Build%20Ship%20Team.md) — the seven-role team, lanes, gates, and artifacts
 - [Design Engineering Skills](docs/Design%20Engineering%20Skills.md)
 - [Goal to Execution](docs/Goal%20to%20Execution.md)

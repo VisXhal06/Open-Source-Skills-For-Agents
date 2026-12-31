@@ -22,6 +22,10 @@ license that is not MIT. Originals are unmodified except where noted.
 | `mcp-builder` | see `skills/mcp-builder/LICENSE.txt` | Anthropic |
 | `webapp-testing` | see `skills/webapp-testing/LICENSE.txt` | Anthropic |
 | `handoff` | see `skills/handoff/LICENSE` | see bundled file |
+| `compliance-check` | Apache-2.0 (see `skills/compliance-check/LICENSE`) | https://github.com/anthropics/knowledge-work-plugins (modified: one missing link removed) |
+| `legal-risk-assessment` | Apache-2.0 (see `skills/legal-risk-assessment/LICENSE`) | https://github.com/anthropics/knowledge-work-plugins |
+| `privacy-policy` | MIT (see `skills/privacy-policy/LICENSE`) | https://github.com/phuryn/pm-skills |
+| `terms-of-service` | MIT (see `skills/terms-of-service/LICENSE`) | https://github.com/shawnpang/startup-founder-skills |
 | `rea` | see skill metadata | `morluto/rea` reverse-engineer-anything skill |
 
 The Apache-2.0 text for the InsForge skills is in `licenses/Apache-2.0.txt`.

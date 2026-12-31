@@ -55,7 +55,7 @@ Skills are not separate programs. They guide the agent's normal tools: reading f
 | Goals, advice, and orchestration | 3 | Goal definition, expert advice, subagent orchestration |
 | Build and ship | 1 | `build-ship-team`: seven named agents, six gates, evidence-based release |
 | Claude Pack (`claude/`) | 31 | AI/ML, proactive testing and system design, senior-dev specialties, design, content, and role skills. See [claude/README.md](claude/README.md) |
-| **Total** | **125** | Plus 7 OpenCode agents, 7 Claude Code agents, 14 commands, and 8 reference notes, 2 reports, and 9 research notes in `docs/` |
+| **Total** | **130** | Plus 7 OpenCode agents, 7 Claude Code agents, 14 commands, and 8 reference notes, 2 reports, and 9 research notes in `docs/` |
 
 ## How skills load
 
